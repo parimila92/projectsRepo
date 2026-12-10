@@ -178,15 +178,5 @@ Pagination and Sorting.
 Search by Date Range.
 Budget Management.
 Export Expense Reports to PDF and Excel.
-👨‍💻 Author
-Srikanth – VCube Software Solutions
 
-Java Full Stack Developer & Trainer
 
-14 Years of IT Experience
-
-Java | Spring Boot | Microservices | React | MySQL | Gen AI
-
-⭐ If you find this project useful, don't forget to star the repository!
-
-Happy Coding! 🚀 yidhi na expense tracker readme file so base cheskuni na linkdin post cheytaki discription yivvu konvhem different nd attractive ga
